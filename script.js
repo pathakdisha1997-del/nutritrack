@@ -70,7 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const data = await res.json();
             
             if (!res.ok) {
-                alert(data.message || 'Login failed');
+                showToast(data.message || 'Login failed', 'error');
                 throw new Error(data.message || 'Login failed');
             }
 
@@ -89,6 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Fetch and render data
             await fetchMeals();
             
+            showToast(data.message || 'Login successful!', 'success');
             loginForm.reset();
         } catch (err) {
             console.error('Login error:', err);
@@ -192,9 +193,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     tableContainer.style.opacity = '1';
                 }, 50);
             }
+            
+            showToast('Meal added successfully!', 'success');
         } catch (err) {
             console.error('Add meal error:', err);
-            alert('Error adding meal: ' + err.message);
+            showToast('Error adding meal: ' + err.message, 'error');
         } finally {
             submitBtn.innerHTML = originalText;
             submitBtn.disabled = false;
@@ -232,6 +235,45 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ---- Helper Functions ----
+
+    // Custom Toast Notification System
+    function showToast(message, type = 'success') {
+        const toast = document.createElement('div');
+        toast.style.position = 'fixed';
+        toast.style.bottom = '20px';
+        toast.style.right = '20px';
+        toast.style.padding = '12px 24px';
+        toast.style.borderRadius = '8px';
+        toast.style.color = '#fff';
+        toast.style.fontWeight = '500';
+        toast.style.zIndex = '9999';
+        toast.style.boxShadow = '0 4px 12px rgba(0,0,0,0.15)';
+        toast.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+        toast.style.transform = 'translateY(20px)';
+        toast.style.opacity = '0';
+        
+        if (type === 'success') {
+            toast.style.backgroundColor = '#10b981'; // Green
+            toast.innerHTML = `<i class="fa-solid fa-circle-check"></i> ${message}`;
+        } else {
+            toast.style.backgroundColor = '#ef4444'; // Red
+            toast.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i> ${message}`;
+        }
+        
+        document.body.appendChild(toast);
+        
+        // Trigger animation
+        setTimeout(() => {
+            toast.style.transform = 'translateY(0)';
+            toast.style.opacity = '1';
+        }, 10);
+        
+        setTimeout(() => {
+            toast.style.opacity = '0';
+            toast.style.transform = 'translateY(20px)';
+            setTimeout(() => toast.remove(), 300);
+        }, 3000);
+    }
 
     // Switch between dashboard views
     function switchView(viewId) {

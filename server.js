@@ -3,6 +3,8 @@ const mongoose = require('mongoose');
 const cors = require('cors');
 const dotenv = require('dotenv');
 const path = require('path');
+const logger = require('./middleware/logger');
+const errorHandler = require('./middleware/errorMiddleware');
 
 // Load environment variables
 dotenv.config();
@@ -12,6 +14,7 @@ const PORT = process.env.PORT || 3000;
 
 // Middleware
 app.use(cors());
+app.use(logger); // Apply logger middleware
 app.use(express.json());
 
 // Serve static frontend files from the root directory
@@ -37,6 +40,9 @@ app.use('/api/meals', mealRoutes);
 app.get('*', (req, res) => {
     res.sendFile(path.join(__dirname, 'index.html'));
 });
+
+// Centralized error handling middleware
+app.use(errorHandler);
 
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);

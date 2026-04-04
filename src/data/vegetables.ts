@@ -1,0 +1,58 @@
+import type { FoodItem } from "@/types/food";
+
+export const vegetables: FoodItem[] = [
+  {
+    id: "veg-spinach",
+    slug: "spinach",
+    name: "Spinach",
+    category: "vegetables",
+    calories: 23,
+    servingSize: "100g",
+    nutrients: {
+      protein: 2.9,
+      carbs: 3.6,
+      fat: 0.4,
+      fiber: 2.2,
+      vitamins: ["Vitamin A", "Vitamin K"],
+      minerals: ["Iron", "Magnesium"],
+    },
+    benefits: ["Supports iron intake", "Low calorie volume food"],
+    tips: ["Add to dal or smoothies"],
+  },
+  {
+    id: "veg-carrot",
+    slug: "carrot",
+    name: "Carrot",
+    category: "vegetables",
+    calories: 41,
+    servingSize: "100g",
+    nutrients: {
+      protein: 0.9,
+      carbs: 10,
+      fat: 0.2,
+      fiber: 2.8,
+      vitamins: ["Vitamin A"],
+      minerals: ["Potassium"],
+    },
+    benefits: ["Supports eye health", "Easy snack"],
+    tips: ["Pair with hummus or curd dip"],
+  },
+  {
+    id: "veg-broccoli",
+    slug: "broccoli",
+    name: "Broccoli",
+    category: "vegetables",
+    calories: 34,
+    servingSize: "100g",
+    nutrients: {
+      protein: 2.8,
+      carbs: 7,
+      fat: 0.4,
+      fiber: 2.6,
+      vitamins: ["Vitamin C", "Vitamin K"],
+      minerals: ["Folate", "Potassium"],
+    },
+    benefits: ["High micronutrient density", "Supports immunity"],
+    tips: ["Steam lightly to retain nutrients"],
+  },
+];

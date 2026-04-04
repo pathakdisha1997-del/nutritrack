@@ -1,0 +1,58 @@
+import type { FoodItem } from "@/types/food";
+
+export const proteins: FoodItem[] = [
+  {
+    id: "protein-egg",
+    slug: "egg",
+    name: "Egg",
+    category: "proteins",
+    calories: 78,
+    servingSize: "1 large egg",
+    nutrients: {
+      protein: 6.3,
+      carbs: 0.6,
+      fat: 5.3,
+      fiber: 0,
+      vitamins: ["Vitamin B12", "Vitamin D"],
+      minerals: ["Selenium", "Iron"],
+    },
+    benefits: ["Complete protein", "Supports satiety"],
+    tips: ["Boiled egg is a low-effort snack"],
+  },
+  {
+    id: "protein-chicken-breast",
+    slug: "chicken-breast",
+    name: "Chicken Breast",
+    category: "proteins",
+    calories: 165,
+    servingSize: "100g cooked",
+    nutrients: {
+      protein: 31,
+      carbs: 0,
+      fat: 3.6,
+      fiber: 0,
+      vitamins: ["Vitamin B6"],
+      minerals: ["Phosphorus", "Selenium"],
+    },
+    benefits: ["High lean protein", "Supports muscle gain"],
+    tips: ["Avoid heavy cream sauces for fat loss plans"],
+  },
+  {
+    id: "protein-fish",
+    slug: "fish",
+    name: "Fish",
+    category: "proteins",
+    calories: 206,
+    servingSize: "100g cooked",
+    nutrients: {
+      protein: 22,
+      carbs: 0,
+      fat: 12,
+      fiber: 0,
+      vitamins: ["Vitamin D", "Vitamin B12"],
+      minerals: ["Iodine", "Selenium"],
+    },
+    benefits: ["Rich in omega-3", "Good protein density"],
+    tips: ["Grill or steam over deep fry"],
+  },
+];

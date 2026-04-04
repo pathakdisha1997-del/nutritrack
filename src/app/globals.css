@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "../styles/animations.css";
+
+:root {
+  --background: #fffaf3;
+  --foreground: #1f2431;
+  --ink: #1f2431;
+  --card: #fffdf8;
+  --border: #e7dfd3;
+  --muted: #f4ede1;
+  --muted-foreground: #6a6f7c;
+  --saffron: #ff8f50;
+  --teal: #1e9fb5;
+  --green: #1db56d;
+  --shadow-soft: 0 16px 40px -20px rgba(26, 25, 20, 0.22);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ink: var(--ink);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-saffron: var(--saffron);
+  --color-teal: var(--teal);
+  --color-green: var(--green);
+  --shadow-soft: var(--shadow-soft);
+  --font-sans: var(--font-space-grotesk);
+  --font-serif: var(--font-zilla);
+}
+
+.dark {
+  --background: #101417;
+  --foreground: #e9f1f0;
+  --ink: #edf5f4;
+  --card: #161d21;
+  --border: #2a363d;
+  --muted: #1a242a;
+  --muted-foreground: #a2b1b9;
+  --saffron: #ffad62;
+  --teal: #48bed3;
+  --green: #4acc89;
+  --shadow-soft: 0 20px 40px -20px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-space-grotesk), sans-serif;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(255, 167, 110, 0.2), transparent 35%),
+    radial-gradient(circle at 88% 14%, rgba(50, 173, 207, 0.15), transparent 35%),
+    radial-gradient(circle at 45% 100%, rgba(63, 188, 118, 0.15), transparent 40%);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-zilla), serif;
+}
+
+.nutri-toast {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--ink);
+}

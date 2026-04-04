@@ -1,0 +1,58 @@
+import type { FoodItem } from "@/types/food";
+
+export const beverages: FoodItem[] = [
+  {
+    id: "bev-chai",
+    slug: "chai",
+    name: "Milk Tea (Chai)",
+    category: "beverages",
+    calories: 50,
+    servingSize: "1 small cup",
+    nutrients: {
+      protein: 1,
+      carbs: 8,
+      fat: 1.6,
+      fiber: 0,
+      vitamins: ["Vitamin B2"],
+      minerals: ["Calcium"],
+    },
+    benefits: ["Comfort drink", "Mild caffeine boost"],
+    tips: ["Use less sugar for fat loss"],
+  },
+  {
+    id: "bev-buttermilk",
+    slug: "buttermilk",
+    name: "Buttermilk",
+    category: "beverages",
+    calories: 40,
+    servingSize: "100ml",
+    nutrients: {
+      protein: 3,
+      carbs: 4,
+      fat: 1,
+      fiber: 0,
+      vitamins: ["Vitamin B12"],
+      minerals: ["Calcium", "Potassium"],
+    },
+    benefits: ["Hydrating", "Supports digestion"],
+    tips: ["Great with lunch in summer"],
+  },
+  {
+    id: "bev-coconut-water",
+    slug: "coconut-water",
+    name: "Coconut Water",
+    category: "beverages",
+    calories: 19,
+    servingSize: "100ml",
+    nutrients: {
+      protein: 0.7,
+      carbs: 3.7,
+      fat: 0.2,
+      fiber: 1.1,
+      vitamins: ["Vitamin C"],
+      minerals: ["Potassium", "Magnesium"],
+    },
+    benefits: ["Electrolyte support", "Low calorie hydration"],
+    tips: ["Useful after sweaty workouts"],
+  },
+];

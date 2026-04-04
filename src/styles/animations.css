@@ -1,0 +1,27 @@
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes clip-reveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.reveal-up {
+  animation: fade-in-up 0.45s ease-out both;
+}
+
+.clip-reveal {
+  animation: clip-reveal 0.55s ease-out both;
+}

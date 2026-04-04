@@ -1,0 +1,58 @@
+import type { FoodItem } from "@/types/food";
+
+export const dairy: FoodItem[] = [
+  {
+    id: "dairy-milk",
+    slug: "milk",
+    name: "Milk (Toned)",
+    category: "dairy",
+    calories: 60,
+    servingSize: "100ml",
+    nutrients: {
+      protein: 3.2,
+      carbs: 4.8,
+      fat: 3,
+      fiber: 0,
+      vitamins: ["Vitamin B12", "Vitamin D"],
+      minerals: ["Calcium", "Phosphorus"],
+    },
+    benefits: ["Supports bone health", "Easy protein add-on"],
+    tips: ["Use in smoothies for extra calories when bulking"],
+  },
+  {
+    id: "dairy-curd",
+    slug: "curd",
+    name: "Curd",
+    category: "dairy",
+    calories: 98,
+    servingSize: "100g",
+    nutrients: {
+      protein: 11,
+      carbs: 3.4,
+      fat: 4.3,
+      fiber: 0,
+      vitamins: ["Vitamin B12"],
+      minerals: ["Calcium", "Potassium"],
+    },
+    benefits: ["Probiotic support", "Cooling and digestive"],
+    tips: ["Pair with lunch in hot weather"],
+  },
+  {
+    id: "dairy-paneer",
+    slug: "paneer",
+    name: "Paneer",
+    category: "dairy",
+    calories: 265,
+    servingSize: "100g",
+    nutrients: {
+      protein: 18.3,
+      carbs: 1.2,
+      fat: 20.8,
+      fiber: 0,
+      vitamins: ["Vitamin B12"],
+      minerals: ["Calcium", "Phosphorus"],
+    },
+    benefits: ["High protein vegetarian option", "Supports muscle recovery"],
+    tips: ["Grill instead of deep frying"],
+  },
+];

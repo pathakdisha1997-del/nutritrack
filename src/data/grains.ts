@@ -1,0 +1,58 @@
+import type { FoodItem } from "@/types/food";
+
+export const grains: FoodItem[] = [
+  {
+    id: "grain-brown-rice",
+    slug: "brown-rice",
+    name: "Brown Rice",
+    category: "grains",
+    calories: 123,
+    servingSize: "100g cooked",
+    nutrients: {
+      protein: 2.7,
+      carbs: 25.6,
+      fat: 1,
+      fiber: 1.6,
+      vitamins: ["Vitamin B1"],
+      minerals: ["Manganese", "Magnesium"],
+    },
+    benefits: ["Steady energy release", "Better satiety than refined rice"],
+    tips: ["Combine with dal for balanced amino acids"],
+  },
+  {
+    id: "grain-oats",
+    slug: "oats",
+    name: "Oats",
+    category: "grains",
+    calories: 389,
+    servingSize: "100g dry",
+    nutrients: {
+      protein: 16.9,
+      carbs: 66.3,
+      fat: 6.9,
+      fiber: 10.6,
+      vitamins: ["Vitamin B1"],
+      minerals: ["Iron", "Magnesium"],
+    },
+    benefits: ["High fiber breakfast base", "Supports heart health"],
+    tips: ["Use 30-50g dry oats per meal"],
+  },
+  {
+    id: "grain-roti",
+    slug: "roti",
+    name: "Whole Wheat Roti",
+    category: "grains",
+    calories: 120,
+    servingSize: "1 medium roti",
+    nutrients: {
+      protein: 3.5,
+      carbs: 18,
+      fat: 3,
+      fiber: 2.8,
+      vitamins: ["Vitamin B3"],
+      minerals: ["Iron", "Selenium"],
+    },
+    benefits: ["Staple carb source", "Good with veg and protein"],
+    tips: ["Use less oil/ghee to keep calories controlled"],
+  },
+];

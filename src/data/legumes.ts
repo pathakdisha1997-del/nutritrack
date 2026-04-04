@@ -1,0 +1,58 @@
+import type { FoodItem } from "@/types/food";
+
+export const legumes: FoodItem[] = [
+  {
+    id: "legume-moong-dal",
+    slug: "moong-dal",
+    name: "Moong Dal",
+    category: "legumes",
+    calories: 104,
+    servingSize: "100g cooked",
+    nutrients: {
+      protein: 7,
+      carbs: 18.3,
+      fat: 0.4,
+      fiber: 4.1,
+      vitamins: ["Folate"],
+      minerals: ["Iron", "Magnesium"],
+    },
+    benefits: ["Easy to digest", "Good vegetarian protein"],
+    tips: ["Pair with rice for complete protein profile"],
+  },
+  {
+    id: "legume-chickpeas",
+    slug: "chickpeas",
+    name: "Chickpeas",
+    category: "legumes",
+    calories: 164,
+    servingSize: "100g cooked",
+    nutrients: {
+      protein: 8.9,
+      carbs: 27.4,
+      fat: 2.6,
+      fiber: 7.6,
+      vitamins: ["Folate", "Vitamin B6"],
+      minerals: ["Iron", "Phosphorus"],
+    },
+    benefits: ["High fiber", "Supports fullness"],
+    tips: ["Use in salads or chana masala"],
+  },
+  {
+    id: "legume-rajma",
+    slug: "rajma",
+    name: "Rajma",
+    category: "legumes",
+    calories: 127,
+    servingSize: "100g cooked",
+    nutrients: {
+      protein: 8.7,
+      carbs: 22.8,
+      fat: 0.5,
+      fiber: 6.4,
+      vitamins: ["Folate"],
+      minerals: ["Iron", "Potassium"],
+    },
+    benefits: ["Plant protein and fiber", "Keeps energy steady"],
+    tips: ["Serve with brown rice and salad"],
+  },
+];
